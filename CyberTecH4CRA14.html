@@ -212,6 +212,7 @@ body.editing .hero-copy>h1{background:none;color:var(--fg);animation:none}
 .ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .fi{display:grid;gap:4px;align-content:start;min-width:0;padding:16px 18px;background:var(--surface)}
 .fi strong{font-weight:600;overflow-wrap:anywhere}
+.fi-list{display:grid;gap:4px;margin:0;padding-left:1.2em}
 .fl2{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
 .card .btn{justify-self:start}
 .media.short{aspect-ratio:2.4/1;min-height:150px}
@@ -420,24 +421,26 @@ html.cv-on{overflow:hidden}
 
       <h2 class="sub" data-e="">Datos del trabajo</h2>
       <div class="ficha">
-        <div class="fi"><span class="fl2" data-e="">Institución</span><strong data-e="">nstituto Técnico Superior Especializado</strong></div>
+        <div class="fi"><span class="fl2" data-e="">Institución</span><strong data-e="">Instituto Técnico Superior Especializado</strong></div>
         <div class="fi"><span class="fl2" data-e="">Asignatura</span><strong data-e="">Habilidades digitales 
 Matemáticas
 Ingles
 Redacción de informe
 </strong></div>
-        <div class="fi"><span class="fl2" data-e="">Autores</span><strong data-e="">Marcos De La Cruz
- Kendall Abrego
-David Pinilla
-Gregory CustodiO 
-Adrian Gonzalez
-Yeremi Rodriguez
-</strong></div>
-        <div class="fi"><span class="fl2" data-e="">Profesores asesores</span><strong data-e="">Jahir Agudo
-Ezequiel Mora
-Diana Forero
- Doralis Batista
-</strong></div>
+        <div class="fi"><span class="fl2" data-e="">Autores</span><ul class="fi-list">
+          <li data-e="">Marcos De La Cruz</li>
+          <li data-e="">Kendall Abrego</li>
+          <li data-e="">David Pinilla</li>
+          <li data-e="">Gregory Custodio</li>
+          <li data-e="">Adrian Gonzalez</li>
+          <li data-e="">Yeremi Rodriguez</li>
+        </ul></div>
+        <div class="fi"><span class="fl2" data-e="">Profesores asesores</span><ul class="fi-list">
+          <li data-e="">Jahir Agudo</li>
+          <li data-e="">Ezequiel Mora</li>
+          <li data-e="">Diana Forero</li>
+          <li data-e="">Doralis Batista</li>
+        </ul></div>
         <div class="fi"><span class="fl2" data-e="">Lugar y fecha</span><strong data-e="">Panamá, 2 de diciembre de 2026</strong></div>
       </div>
 
