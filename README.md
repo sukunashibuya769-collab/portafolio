@@ -14,6 +14,10 @@ Portafolio web del curso de Habilidades Digitales del Instituto Técnico Superio
 
 https://trabajos-rho.vercel.app
 
+## Repositorio
+
+https://github.com/sukunashibuya769-collab/portafolio
+
 ## Uso de IA
 
 Se utilizó un asistente de IA integrado en el entorno de desarrollo para apoyar la estructura y el diseño de la página, organizar las evidencias extraídas del portafolio y revisar el comportamiento responsive. El equipo debe revisar y comprender el código, personalizar los nombres y validar el resultado antes de la entrega.
