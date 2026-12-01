@@ -1112,4 +1112,26 @@ renderNav();afterContent();show();restoreLocalVideos().catch(()=>toast('No se pu
 })();
 </script>
 <script>document.getElementById('anio').textContent=new Date().getFullYear();</script>
+<script>
+  (() => {
+    const heading = Array.from(document.querySelectorAll('h2')).find((el) =>
+      el.textContent.trim() === 'Imagen de presentación'
+    );
+    if (!heading) return;
+
+    heading.textContent = 'Video de presentación';
+    const figure = heading.nextElementSibling;
+    if (!figure || !figure.classList.contains('fig')) return;
+
+    figure.innerHTML = `
+      <div class="media" data-media="video">
+        <video autoplay muted loop playsinline controls preload="metadata">
+          <source src="presentacion.mp4" type="video/mp4">
+          Tu navegador no admite la reproducción de video.
+        </video>
+      </div>
+      <figcaption class="fgcap"><b>Video de presentación</b></figcaption>
+    `;
+  })();
+</script>
 </body></html>

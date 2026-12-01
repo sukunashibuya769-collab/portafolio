@@ -12,9 +12,10 @@ Portafolio web del curso de Habilidades Digitales del Instituto Técnico Superio
 
 ## Sitio publicado
 
-https://cybertech4cra14.vercel.app
+- Portafolio: https://trabajos-l2dy.vercel.app
+- CyberTech: https://cybertech4cra14.vercel.app/cyber
 
-El dominio principal muestra `CyberTecH4CRA14.html`. La portada del portafolio sigue disponible en `/index.html`.
+El portafolio existente está publicado en el proyecto `trabajos-l2dy`; CyberTech se publica por separado en el proyecto `cybertech4cra14`.
 
 ## Repositorio
 
