@@ -1,0 +1,274 @@
+[
+  {
+    "id": "investigacion",
+    "number": "01",
+    "title": "Investigación 1: Fundamentos del pensamiento algorítmico y programación",
+    "description": "Conceptos centrales de algoritmos, variables, expresiones y representación estructurada.",
+    "guide": [
+      "img/image1.jpg",
+      "img/image2.jpg",
+      "img/image3.jpg",
+      "img/image4.jpg"
+    ],
+    "work": [
+      "img/image5.jpg",
+      "img/image6.jpg",
+      "img/image7.jpg",
+      "img/image8.jpg",
+      "img/image9.jpg",
+      "img/image10.jpg",
+      "img/image11.jpg",
+      "img/image12.jpg",
+      "img/image13.jpg",
+      "img/image14.jpg",
+      "img/image15.jpg",
+      "img/image16.jpg"
+    ],
+    "pdf": "docs/investigacion-1-pensamiento-algoritmico.pdf"
+  },
+  {
+    "id": "taller1",
+    "number": "02",
+    "title": "Taller 1: Operaciones combinadas y factura digital con ITBMS",
+    "description": "Operaciones combinadas y cálculo de una factura aplicando el ITBMS.",
+    "guide": [
+      "img/image17.jpg",
+      "img/image18.jpg",
+      "img/image19.jpg",
+      "img/image20.jpg",
+      "img/image21.jpg"
+    ],
+    "work": [
+      "img/port001.jpg",
+      "img/port002.jpg",
+      "img/port003.jpg",
+      "img/port004.jpg"
+    ],
+    "pdf": "docs/taller-1-factura-itbms.pdf"
+  },
+  {
+    "id": "taller2",
+    "number": "03",
+    "title": "Taller 2: Verificación de aprobación y calificaciones",
+    "description": "Algoritmo para verificar aprobación y asignar calificaciones por letras.",
+    "guide": [
+      "img/port005.jpg",
+      "img/port006.jpg",
+      "img/port007.jpg",
+      "img/port008.jpg",
+      "img/port009.jpg",
+      "img/port010.jpg"
+    ],
+    "work": [
+      "img/port011.jpg",
+      "img/port012.jpg",
+      "img/port013.jpg",
+      "img/port014.jpg",
+      "img/port015.jpg"
+    ],
+    "pdf": "docs/taller-2-calificaciones.pdf"
+  },
+  {
+    "id": "taller3",
+    "number": "04",
+    "title": "Taller 3: Compras con descuentos y préstamo bancario",
+    "description": "Código y diagramas de flujo para descuentos, compras y préstamos bancarios.",
+    "guide": [
+      "img/port016.jpg",
+      "img/port017.jpg",
+      "img/port018.jpg",
+      "img/port019.jpg",
+      "img/port020.jpg",
+      "img/port021.jpg",
+      "img/port022.jpg",
+      "img/port023.jpg",
+      "img/port024.jpg",
+      "img/port025.jpg"
+    ],
+    "work": [
+      "img/port026.jpg",
+      "img/port027.jpg",
+      "img/port028.jpg",
+      "img/port029.jpg",
+      "img/port030.jpg",
+      "img/port031.jpg",
+      "img/port032.jpg",
+      "img/port033.jpg"
+    ],
+    "pdf": "docs/taller-3-descuentos-prestamo.pdf"
+  },
+  {
+    "id": "taller4",
+    "number": "05",
+    "title": "Taller 4: Dulcería del cine y taquilla de boletos",
+    "description": "Ejercicios de PSeInt aplicados a ventas de dulcería y boletos de cine.",
+    "guide": [
+      "img/port034.jpg",
+      "img/port035.jpg",
+      "img/port036.jpg",
+      "img/port037.jpg",
+      "img/port038.jpg",
+      "img/port039.jpg",
+      "img/port040.jpg",
+      "img/port041.jpg"
+    ],
+    "work": [
+      "img/port042.jpg",
+      "img/port043.jpg",
+      "img/port044.jpg",
+      "img/port045.jpg",
+      "img/port046.jpg",
+      "img/port047.jpg"
+    ],
+    "pdf": "docs/taller-4-dulceria-cine.pdf"
+  },
+  {
+    "id": "clasevirtual",
+    "number": "06",
+    "title": "Taller Clase Virtual 12-10-26",
+    "description": "Desarrollo y evidencia del taller realizado durante la clase virtual.",
+    "guide": [
+      "img/port048.jpg",
+      "img/port049.jpg",
+      "img/port050.jpg",
+      "img/port051.jpg"
+    ],
+    "work": [
+      "img/port052.jpg",
+      "img/port053.jpg",
+      "img/port054.jpg",
+      "img/port055.jpg",
+      "img/port056.jpg",
+      "img/port057.jpg",
+      "img/port058.jpg",
+      "img/port059.jpg"
+    ],
+    "pdf": "docs/taller-clase-virtual-12-10.pdf"
+  },
+  {
+    "id": "pptx",
+    "number": "07",
+    "title": "Presentación PPTX: Ciudadanía digital y ciberseguridad",
+    "description": "Presentación sobre ciudadanía digital, riesgos digitales y buenas prácticas de ciberseguridad.",
+    "guide": [
+      "img/port060.jpg",
+      "img/port061.jpg",
+      "img/port062.jpg",
+      "img/port063.jpg",
+      "img/port064.jpg",
+      "img/port065.jpg",
+      "img/port066.jpg",
+      "img/port067.jpg",
+      "img/port068.jpg"
+    ],
+    "work": [
+      "img/port069.jpg",
+      "img/port070.jpg",
+      "img/port071.jpg",
+      "img/port072.jpg",
+      "img/port073.jpg",
+      "img/port074.jpg",
+      "img/port075.jpg",
+      "img/port076.jpg",
+      "img/port077.jpg",
+      "img/port078.jpg",
+      "img/port079.jpg",
+      "img/port080.jpg",
+      "img/port081.jpg",
+      "img/port082.jpg"
+    ],
+    "pdf": "docs/presentacion-ciudadania-digital.pdf"
+  },
+  {
+    "id": "informe",
+    "number": "08",
+    "title": "Informe escrito del proyecto del grupo 5",
+    "description": "Informe académico elaborado para sustentar el proyecto sobre ciudadanía digital y ciberseguridad.",
+    "guide": [],
+    "work": [
+      "img/port083.jpg",
+      "img/port084.jpg",
+      "img/port085.jpg",
+      "img/port086.jpg",
+      "img/port087.jpg",
+      "img/port088.jpg",
+      "img/port089.jpg",
+      "img/port090.jpg",
+      "img/port091.jpg",
+      "img/port092.jpg",
+      "img/port093.jpg",
+      "img/port094.jpg",
+      "img/port095.jpg",
+      "img/port096.jpg",
+      "img/port097.jpg",
+      "img/port098.jpg",
+      "img/port099.jpg",
+      "img/port100.jpg"
+    ],
+    "pdf": "docs/informe-escrito-grupo-5.pdf"
+  },
+  {
+    "id": "ia",
+    "number": "09",
+    "title": "Taller de IA generativa",
+    "description": "Uso de Claude, Gamma y Canva para crear y mejorar presentaciones digitales.",
+    "guide": [
+      "img/port101.jpg",
+      "img/port102.jpg",
+      "img/port103.jpg",
+      "img/port104.jpg"
+    ],
+    "work": [
+      "img/port105.jpg",
+      "img/port106.jpg",
+      "img/port107.jpg",
+      "img/port108.jpg",
+      "img/port109.jpg",
+      "img/port110.jpg",
+      "img/port111.jpg",
+      "img/port112.jpg",
+      "img/port113.jpg",
+      "img/port114.jpg",
+      "img/port115.jpg",
+      "img/port116.jpg",
+      "img/port117.jpg",
+      "img/port118.jpg",
+      "img/port119.jpg",
+      "img/port120.jpg",
+      "img/port121.jpg",
+      "img/port122.jpg",
+      "img/port123.jpg",
+      "img/port124.jpg",
+      "img/port125.jpg",
+      "img/port126.jpg",
+      "img/port127.jpg",
+      "img/port128.jpg"
+    ],
+    "pdf": "docs/taller-ias-generativas.pdf"
+  },
+  {
+    "id": "excel",
+    "number": "10",
+    "title": "Taller de Excel: TecnoPana",
+    "description": "Datos base, cálculos, tablas y libro de ventas de octubre de 2026.",
+    "guide": [
+      "img/port129.jpg",
+      "img/port130.jpg",
+      "img/port131.jpg",
+      "img/port132.jpg",
+      "img/port133.jpg",
+      "img/port134.jpg",
+      "img/port135.jpg"
+    ],
+    "work": [
+      "img/port136.jpg",
+      "img/port137.jpg",
+      "img/port138.jpg",
+      "img/port139.jpg",
+      "img/port140.jpg",
+      "img/port141.jpg",
+      "img/port142.jpg"
+    ],
+    "pdf": "docs/taller-excel-tecnopana.pdf"
+  }
+]

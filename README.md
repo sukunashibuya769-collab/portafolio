@@ -12,7 +12,7 @@ Portafolio web del curso de Habilidades Digitales del Instituto Técnico Superio
 
 ## Sitio publicado
 
-Pendiente de publicar en Vercel. Agrega aquí la URL cuando esté disponible.
+https://trabajos-rho.vercel.app
 
 ## Uso de IA
 
@@ -25,6 +25,7 @@ Se utilizó un asistente de IA integrado en el entorno de desarrollo para apoyar
 - `img/manifest.json`: separación de imágenes por actividad y tipo de evidencia.
 - `img/`: imágenes extraídas del portafolio proporcionado.
 - `docs/`: PDFs de los trabajos vinculados desde las tarjetas de evidencias.
+- `docs/Abrego_Kendal_Bitacora_IA.docx`: borrador de bitácora de IA preparado con conversaciones reales; revisar reflexión personal y exportar a PDF antes de entregar.
 
 ## Ejecución local
 
