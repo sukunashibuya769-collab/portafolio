@@ -12,7 +12,9 @@ Portafolio web del curso de Habilidades Digitales del Instituto Técnico Superio
 
 ## Sitio publicado
 
-https://trabajos-rho.vercel.app
+https://cybertech4cra14.vercel.app
+
+El dominio principal muestra `CyberTecH4CRA14.html`. La portada del portafolio sigue disponible en `/index.html`.
 
 ## Repositorio
 

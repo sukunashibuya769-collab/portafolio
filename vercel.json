@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/CyberTecH4CRA14.html"
+    }
+  ]
+}
