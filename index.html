@@ -67,10 +67,18 @@
     }
 
     @media (max-width: 639px) {
-      h1 { font-size: clamp(3.2rem, 15vw, 5rem) !important; }
+      h1 { font-size: clamp(2.85rem, 14vw, 5rem) !important; }
       h2 { overflow-wrap: anywhere; }
-      #main-menu { max-height: calc(100vh - 84px); overflow-y: auto; }
+      #main-menu {
+        max-height: calc(100vh - 84px);
+        max-height: calc(100dvh - 84px);
+        overflow-y: auto;
+      }
       dialog img { width: 100%; }
+    }
+
+    @media (max-width: 359px) {
+      #main-menu { left: .75rem; right: .75rem; }
     }
   </style>
 </head>
@@ -105,7 +113,7 @@
   <main>
     <section id="inicio" class="overflow-hidden">
       <div class="mx-auto grid min-h-[680px] max-w-[1440px] items-center gap-10 px-5 py-14 lg:grid-cols-[1.35fr_.65fr] lg:px-10 lg:py-20">
-        <div>
+        <div class="min-w-0">
           <p class="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-xs font-black uppercase tracking-[0.16em] shadow-[3px_3px_0_#10172a]">
             <span class="size-2 rounded-full bg-sky shadow-[0_0_10px_#45dcff]"></span> CRA 14
           </p>
@@ -127,7 +135,7 @@
         </div>
 
         <div class="relative mx-auto grid min-h-[380px] w-full max-w-[430px] place-items-center">
-          <div class="float-card relative grid size-72 place-items-center rounded-[42%_58%_56%_44%/48%_44%_56%_52%] bg-purple shadow-[0_0_55px_#a78bfa55] sm:size-80">
+          <div class="float-card relative grid size-64 place-items-center rounded-[42%_58%_56%_44%/48%_44%_56%_52%] bg-purple shadow-[0_0_55px_#a78bfa55] sm:size-80">
             <span class="grid size-52 place-items-center rounded-full border-8 border-cream bg-sky text-center text-5xl font-black leading-[0.9] text-[#080d1b]">
               ITSE
               <span class="block text-xl text-purple">CRA 14</span>

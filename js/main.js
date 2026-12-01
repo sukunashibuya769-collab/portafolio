@@ -3,7 +3,9 @@ const mainMenu = document.querySelector("#main-menu");
 
 menuButton?.addEventListener("click", () => {
   const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-  menuButton.setAttribute("aria-expanded", String(!isOpen));
+  const shouldOpen = !isOpen;
+  menuButton.setAttribute("aria-expanded", String(shouldOpen));
+  menuButton.setAttribute("aria-label", shouldOpen ? "Cerrar menú" : "Abrir menú");
   mainMenu.classList.toggle("hidden");
 });
 
@@ -11,6 +13,7 @@ document.querySelectorAll(".nav-link").forEach((link) => {
   link.addEventListener("click", () => {
     if (window.innerWidth < 1024) {
       menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Abrir menú");
       mainMenu.classList.add("hidden");
     }
   });
@@ -19,6 +22,8 @@ document.querySelectorAll(".nav-link").forEach((link) => {
 window.addEventListener("resize", () => {
   if (window.innerWidth >= 1024) {
     mainMenu.classList.remove("hidden");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Abrir menú");
   } else if (menuButton.getAttribute("aria-expanded") !== "true") {
     mainMenu.classList.add("hidden");
   }
