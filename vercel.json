@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
-      "destination": "/CyberTecH4CRA14.html"
+      "destination": "/CyberTecH4CRA14.html",
+      "permanent": false
     }
   ]
 }
