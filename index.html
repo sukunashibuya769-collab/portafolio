@@ -3,19 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10172a">
+  <meta name="theme-color" content="#080d1b">
   <meta name="description" content="Portafolio de Habilidades Digitales del equipo CRA 14 del Instituto Técnico Superior Especializado.">
   <title>CRA 14 | Portafolio de Habilidades Digitales</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style type="text/tailwindcss">
     @theme {
       --font-sans: Inter, Arial, "Helvetica Neue", sans-serif;
-      --color-cream: #f8f5ef;
-      --color-ink: #10172a;
-      --color-purple: #7047eb;
-      --color-coral: #ff6b65;
-      --color-lime: #c8f56a;
-      --color-sky: #79d2ff;
+      --color-cream: #080d1b;
+      --color-ink: #e9f2ff;
+      --color-canvas: #101a2e;
+      --color-purple: #a78bfa;
+      --color-coral: #ff648c;
+      --color-lime: #c7ff62;
+      --color-sky: #45dcff;
+      --color-yellow: #c7ff62;
+      --color-red: #ff648c;
+      --color-blue: #45dcff;
     }
 
     @keyframes float {
@@ -29,9 +33,12 @@
 
     body {
       background:
-        radial-gradient(circle at 12% 10%, rgba(121,210,255,.20), transparent 18rem),
-        radial-gradient(circle at 88% 18%, rgba(255,107,101,.14), transparent 20rem),
-        #f8f5ef;
+        linear-gradient(rgba(69,220,255,.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(69,220,255,.045) 1px, transparent 1px),
+        radial-gradient(circle at 12% 10%, rgba(69,220,255,.14), transparent 22rem),
+        radial-gradient(circle at 88% 18%, rgba(167,139,250,.16), transparent 24rem),
+        #080d1b;
+      background-size: 40px 40px, 40px 40px, auto, auto, auto;
     }
 
     .float-card { animation: float 6s ease-in-out infinite; }
@@ -48,7 +55,7 @@
       right: 1rem;
       bottom: .55rem;
       height: 2px;
-      background: #7047eb;
+      background: #45dcff;
       transform: scaleX(0);
       transition: transform .2s ease;
     }
@@ -69,27 +76,27 @@
 </head>
 
 <body class="font-sans text-ink antialiased selection:bg-purple selection:text-white">
-  <header class="sticky top-0 z-50 border-b border-ink/10 bg-cream/90 backdrop-blur-xl">
+  <header class="sticky top-0 z-50 border-b border-sky/20 bg-cream/90 backdrop-blur-xl">
     <nav class="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-3 lg:px-10" aria-label="Navegación principal">
       <a href="#inicio" class="flex items-center gap-3" aria-label="Ir al inicio">
-        <span class="grid size-11 place-items-center rounded-2xl bg-purple text-sm font-black text-white shadow-[3px_3px_0_#10172a]">IT</span>
+        <span class="grid size-11 place-items-center rounded-2xl bg-purple text-sm font-black text-white shadow-[0_0_18px_#a78bfa88]">IT</span>
         <span class="max-w-44 text-[11px] font-black uppercase leading-[1.05] tracking-[0.12em]">
           Instituto Técnico Superior Especializado
         </span>
       </a>
 
-      <button id="menu-button" type="button" class="grid size-11 place-items-center rounded-2xl border-2 border-ink bg-white lg:hidden" aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">
+      <button id="menu-button" type="button" class="grid size-11 place-items-center rounded-2xl border border-sky/50 bg-canvas lg:hidden" aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">
         <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 fill-none stroke-current" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
 
-      <div id="main-menu" class="absolute left-5 right-5 top-[68px] hidden rounded-3xl border-2 border-ink bg-white p-2 shadow-[8px_8px_0_#10172a] lg:static lg:flex lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
+      <div id="main-menu" class="absolute left-5 right-5 top-[68px] hidden rounded-3xl border border-sky/40 bg-canvas p-2 shadow-[0_0_28px_#45dcff22] lg:static lg:flex lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
         <ul class="flex w-full flex-col lg:flex-row lg:items-center lg:gap-1">
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#inicio">Inicio</a></li>
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#sobre-mi">Equipo</a></li>
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#docente">Docente</a></li>
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#habilidades">Competencias</a></li>
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#evidencias">Evidencias</a></li>
-          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-lime" href="#reflexion">Reflexión</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#sobre-mi">Equipo</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#docente">Docente</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#habilidades">Competencias</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#evidencias">Evidencias</a></li>
+          <li><a class="nav-link block rounded-xl px-4 py-3 text-xs font-black uppercase tracking-widest hover:bg-sky hover:text-[#080d1b]" href="#reflexion">Reflexión</a></li>
         </ul>
       </div>
     </nav>
@@ -100,7 +107,7 @@
       <div class="mx-auto grid min-h-[680px] max-w-[1440px] items-center gap-10 px-5 py-14 lg:grid-cols-[1.35fr_.65fr] lg:px-10 lg:py-20">
         <div>
           <p class="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-2 text-xs font-black uppercase tracking-[0.16em] shadow-[3px_3px_0_#10172a]">
-            <span class="size-2 rounded-full bg-coral"></span> CRA 14
+            <span class="size-2 rounded-full bg-sky shadow-[0_0_10px_#45dcff]"></span> CRA 14
           </p>
           <h1 class="mt-8 text-[clamp(4.5rem,10vw,9.5rem)] font-black leading-[0.82] tracking-[-0.075em]">
             Porta<span class="text-purple">folio</span>
@@ -110,7 +117,7 @@
           </p>
 
           <div class="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-            <a href="#evidencias" class="inline-flex min-h-14 items-center gap-3 rounded-full bg-purple px-7 text-sm font-black uppercase tracking-wider text-white shadow-[5px_5px_0_#10172a] transition hover:-translate-y-1 hover:shadow-[8px_8px_0_#10172a]">
+            <a href="#evidencias" class="inline-flex min-h-14 items-center gap-3 rounded-full bg-purple px-7 text-sm font-black uppercase tracking-wider text-white shadow-[0_0_24px_#a78bfa66] transition hover:-translate-y-1 hover:shadow-[0_0_34px_#a78bfa99]">
               Explorar evidencias <span aria-hidden="true">↓</span>
             </a>
             <p class="max-w-xs text-sm font-bold leading-6 text-ink/60">
@@ -120,18 +127,18 @@
         </div>
 
         <div class="relative mx-auto grid min-h-[380px] w-full max-w-[430px] place-items-center">
-          <div class="float-card relative grid size-72 place-items-center rounded-[42%_58%_56%_44%/48%_44%_56%_52%] bg-coral shadow-[18px_18px_0_#10172a] sm:size-80">
-            <span class="grid size-52 place-items-center rounded-full border-8 border-cream bg-sky text-center text-5xl font-black leading-[0.9] text-ink">
+          <div class="float-card relative grid size-72 place-items-center rounded-[42%_58%_56%_44%/48%_44%_56%_52%] bg-purple shadow-[0_0_55px_#a78bfa55] sm:size-80">
+            <span class="grid size-52 place-items-center rounded-full border-8 border-cream bg-sky text-center text-5xl font-black leading-[0.9] text-[#080d1b]">
               ITSE
               <span class="block text-xl text-purple">CRA 14</span>
             </span>
           </div>
-          <span class="absolute -left-2 top-8 rotate-[-10deg] rounded-full border-2 border-ink bg-lime px-4 py-2 text-xs font-black uppercase shadow-[3px_3px_0_#10172a]">Crear</span>
-          <span class="absolute bottom-6 right-0 rotate-6 rounded-full border-2 border-ink bg-white px-4 py-2 text-xs font-black uppercase shadow-[3px_3px_0_#10172a]">Documentar</span>
+          <span class="absolute -left-2 top-8 rotate-[-10deg] rounded-full border border-lime bg-[#101a2e] px-4 py-2 text-xs font-black uppercase text-lime shadow-[0_0_18px_#c7ff6244]">Crear</span>
+          <span class="absolute bottom-6 right-0 rotate-6 rounded-full border border-sky bg-[#101a2e] px-4 py-2 text-xs font-black uppercase text-sky shadow-[0_0_18px_#45dcff44]">Documentar</span>
         </div>
       </div>
 
-      <div class="overflow-hidden border-y border-ink bg-ink py-3 text-white">
+      <div class="overflow-hidden border-y border-sky/30 bg-[#050914] py-3 text-white">
         <div class="marquee-track flex w-max">
           <p class="whitespace-nowrap pr-10 text-sm font-black uppercase tracking-[0.24em]">Algoritmos <span class="px-5 text-lime">✦</span> PSeInt <span class="px-5 text-sky">✦</span> Presentaciones <span class="px-5 text-coral">✦</span> IA generativa <span class="px-5 text-lime">✦</span> Excel <span class="px-5 text-sky">✦</span></p>
           <p class="whitespace-nowrap pr-10 text-sm font-black uppercase tracking-[0.24em]" aria-hidden="true">Algoritmos <span class="px-5 text-lime">✦</span> PSeInt <span class="px-5 text-sky">✦</span> Presentaciones <span class="px-5 text-coral">✦</span> IA generativa <span class="px-5 text-lime">✦</span> Excel <span class="px-5 text-sky">✦</span></p>
@@ -148,34 +155,34 @@
           </div>
 
           <ol class="grid gap-3 sm:grid-cols-2">
-            <li class="reveal rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_#10172a]"><span class="text-xs font-black text-purple">01</span><h3 class="mt-6 text-2xl font-black">Adrian Gonzalez</h3></li>
-            <li class="reveal rounded-3xl border-2 border-ink bg-lime p-5 shadow-[5px_5px_0_#10172a]"><span class="text-xs font-black text-ink/50">02</span><h3 class="mt-6 text-2xl font-black">Marco de la Cruz</h3></li>
-            <li class="reveal rounded-3xl border-2 border-ink bg-sky p-5 shadow-[5px_5px_0_#10172a]"><span class="text-xs font-black text-ink/50">03</span><h3 class="mt-6 text-2xl font-black">David Pinilla</h3></li>
-            <li class="reveal rounded-3xl border-2 border-ink bg-coral p-5 shadow-[5px_5px_0_#10172a]"><span class="text-xs font-black text-white">04</span><h3 class="mt-6 text-2xl font-black text-white">Gregori Custodio</h3></li>
-            <li class="reveal rounded-3xl border-2 border-ink bg-purple p-5 shadow-[5px_5px_0_#10172a] sm:col-span-1"><span class="text-xs font-black text-lime">05</span><h3 class="mt-6 text-2xl font-black text-white">Jeremi Rodriguez</h3></li>
-            <li class="reveal rounded-3xl border-2 border-ink bg-white p-5 shadow-[5px_5px_0_#10172a]"><span class="text-xs font-black text-coral">06</span><h3 class="mt-6 text-2xl font-black">Kendal Abrego</h3></li>
+            <li class="reveal rounded-3xl border border-sky/35 bg-canvas p-5 shadow-[0_0_22px_#45dcff12]"><span class="text-xs font-black text-purple">01</span><h3 class="mt-6 text-2xl font-black">Adrian Gonzalez</h3></li>
+            <li class="reveal rounded-3xl border border-lime/50 bg-canvas p-5 shadow-[0_0_22px_#c7ff6212]"><span class="text-xs font-black text-lime">02</span><h3 class="mt-6 text-2xl font-black">Marco de la Cruz</h3></li>
+            <li class="reveal rounded-3xl border border-sky/35 bg-canvas p-5 shadow-[0_0_22px_#45dcff12]"><span class="text-xs font-black text-sky">03</span><h3 class="mt-6 text-2xl font-black">David Pinilla</h3></li>
+            <li class="reveal rounded-3xl border border-coral/45 bg-canvas p-5 shadow-[0_0_22px_#ff648c12]"><span class="text-xs font-black text-coral">04</span><h3 class="mt-6 text-2xl font-black">Gregori Custodio</h3></li>
+            <li class="reveal rounded-3xl border border-purple/45 bg-canvas p-5 shadow-[0_0_22px_#a78bfa12] sm:col-span-1"><span class="text-xs font-black text-purple">05</span><h3 class="mt-6 text-2xl font-black">Jeremi Rodriguez</h3></li>
+            <li class="reveal rounded-3xl border border-coral/45 bg-canvas p-5 shadow-[0_0_22px_#ff648c12]"><span class="text-xs font-black text-coral">06</span><h3 class="mt-6 text-2xl font-black">Kendal Abrego</h3></li>
           </ol>
         </div>
       </div>
     </section>
 
     <section id="docente" class="px-5 pb-20 lg:px-10 lg:pb-28">
-      <div class="mx-auto max-w-[1440px] rounded-[2.5rem] border-2 border-ink bg-sky p-8 shadow-[8px_8px_0_#10172a] sm:p-12">
-        <p class="text-xs font-black uppercase tracking-[0.22em]">Docente</p>
-        <h2 class="mt-4 text-5xl font-black leading-[0.9] tracking-[-0.06em] sm:text-7xl">Jahir Agudo</h2>
+      <div class="mx-auto max-w-[1440px] rounded-[2.5rem] border border-sky/40 bg-canvas p-8 shadow-[0_0_38px_#45dcff18] sm:p-12">
+        <p class="text-xs font-black uppercase tracking-[0.22em] text-sky">Docente</p>
+        <h2 class="mt-4 text-5xl font-black leading-[0.9] tracking-[-0.06em] text-white sm:text-7xl">Jahir Agudo</h2>
       </div>
     </section>
 
-    <section id="habilidades" class="bg-ink py-20 text-white lg:py-28">
+    <section id="habilidades" class="border-y border-sky/20 bg-[#060a16] py-20 text-white lg:py-28">
       <div class="mx-auto max-w-[1440px] px-5 lg:px-10">
         <p class="text-xs font-black uppercase tracking-[0.22em] text-lime">02 / Competencias</p>
         <h2 class="mt-4 max-w-5xl text-6xl font-black leading-[0.86] tracking-[-0.06em] lg:text-8xl">Lo que desarrollamos</h2>
 
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <article class="reveal min-h-72 rounded-[2rem] bg-lime p-6 text-ink"><span class="text-xs font-black">01</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Algoritmos</h3><p class="mt-4 text-sm font-bold leading-6">Variables, expresiones y diagramas de flujo.</p></article>
-          <article class="reveal min-h-72 rounded-[2rem] bg-sky p-6 text-ink"><span class="text-xs font-black">02</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">PSeInt</h3><p class="mt-4 text-sm font-bold leading-6">Operaciones y estructuras condicionales.</p></article>
-          <article class="reveal min-h-72 rounded-[2rem] bg-white p-6 text-ink"><span class="text-xs font-black text-purple">03</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Pruebas</h3><p class="mt-4 text-sm font-bold leading-6">Casos de entrada y análisis de resultados.</p></article>
-          <article class="reveal min-h-72 rounded-[2rem] bg-coral p-6 text-white"><span class="text-xs font-black">04</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Herramientas</h3><p class="mt-4 text-sm font-bold leading-6">IA, presentaciones y hojas de cálculo.</p></article>
+          <article class="reveal min-h-72 rounded-[2rem] border border-lime/50 border-t-4 border-t-lime bg-canvas p-6 text-white shadow-[0_0_28px_#c7ff6212]"><span class="text-xs font-black text-lime">01</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Algoritmos</h3><p class="mt-4 text-sm font-bold leading-6 text-white/65">Variables, expresiones y diagramas de flujo.</p></article>
+          <article class="reveal min-h-72 rounded-[2rem] border border-sky/50 border-t-4 border-t-sky bg-canvas p-6 text-white shadow-[0_0_28px_#45dcff12]"><span class="text-xs font-black text-sky">02</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">PSeInt</h3><p class="mt-4 text-sm font-bold leading-6 text-white/65">Operaciones y estructuras condicionales.</p></article>
+          <article class="reveal min-h-72 rounded-[2rem] border border-purple/50 border-t-4 border-t-purple bg-canvas p-6 text-white shadow-[0_0_28px_#a78bfa12]"><span class="text-xs font-black text-purple">03</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Pruebas</h3><p class="mt-4 text-sm font-bold leading-6 text-white/65">Casos de entrada y análisis de resultados.</p></article>
+          <article class="reveal min-h-72 rounded-[2rem] border border-coral/50 border-t-4 border-t-coral bg-canvas p-6 text-white shadow-[0_0_28px_#ff648c12]"><span class="text-xs font-black text-coral">04</span><h3 class="mt-24 text-3xl font-black uppercase leading-none">Herramientas</h3><p class="mt-4 text-sm font-bold leading-6 text-white/65">IA, presentaciones y hojas de cálculo.</p></article>
         </div>
 
         <div id="linea-de-tiempo" class="mt-20">
@@ -204,8 +211,8 @@
     </section>
 
     <section id="reflexion" class="px-5 pb-20 lg:px-10">
-      <div class="mx-auto grid max-w-[1440px] overflow-hidden rounded-[2.5rem] border-2 border-ink bg-white shadow-[10px_10px_0_#10172a] lg:grid-cols-[.8fr_1.2fr]">
-        <div class="bg-lime p-8 lg:p-12">
+      <div class="mx-auto grid max-w-[1440px] overflow-hidden rounded-[2.5rem] border border-sky/30 bg-canvas shadow-[0_0_38px_#45dcff18] lg:grid-cols-[.8fr_1.2fr]">
+        <div class="bg-lime p-8 text-[#080d1b] lg:p-12">
           <p class="text-xs font-black uppercase tracking-[0.22em]">05 / Reflexión</p>
           <h2 class="mt-6 text-6xl font-black leading-[0.86] tracking-[-0.06em] lg:text-8xl">Lo que aprendimos</h2>
         </div>
@@ -221,14 +228,14 @@
     </section>
   </main>
 
-  <footer class="border-t border-ink/10 px-5 py-7 lg:px-10">
+  <footer class="border-t border-sky/20 px-5 py-7 lg:px-10">
     <div class="mx-auto flex max-w-[1440px] flex-col gap-3 text-xs font-black uppercase tracking-widest sm:flex-row sm:items-center sm:justify-between">
       <p>&copy; <span id="current-year"></span> Instituto Técnico Superior Especializado · CRA 14</p>
       <a href="#inicio" class="text-purple">Volver arriba ↑</a>
     </div>
   </footer>
 
-  <dialog id="image-dialog" class="m-auto max-h-[92vh] max-w-[94vw] overflow-hidden rounded-3xl border-2 border-ink bg-cream p-2 text-ink backdrop:bg-ink/85">
+  <dialog id="image-dialog" class="m-auto max-h-[92vh] max-w-[94vw] overflow-hidden rounded-3xl border border-sky/50 bg-cream p-2 text-ink shadow-[0_0_40px_#45dcff33] backdrop:bg-[#02040b]/90">
     <button id="close-image-dialog" type="button" class="absolute right-5 top-5 z-10 grid size-11 place-items-center rounded-full border-2 border-ink bg-coral text-xl font-black text-white" aria-label="Cerrar imagen">×</button>
     <img id="dialog-image" src="" alt="Vista ampliada de evidencia" class="max-h-[88vh] max-w-[90vw] rounded-2xl object-contain">
   </dialog>
