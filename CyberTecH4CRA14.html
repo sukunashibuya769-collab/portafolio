@@ -757,7 +757,7 @@ const defaultEnglish=$('[data-panel="p2"]',portfolioTemplate),defaultKendalCard=
 if(defaultKendalCard){
   const title=$('h3',defaultKendalCard),image=$('.media img',defaultKendalCard),link=$('a.ext',defaultKendalCard);
   if(title)title.textContent='Kendal Abrego';
-  if(image){image.src='img/english-kendal.jpg';image.alt='Portafolio de inglés de Kendal Abrego'}
+  if(image)image.alt='Portafolio de inglés de Kendal Abrego'
   if(link){link.href='docs/portafolio-kendal.pdf';link.removeAttribute('target');link.removeAttribute('rel')}
   defaults.portafolio=portfolioTemplate.innerHTML
 }
