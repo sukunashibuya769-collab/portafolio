@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">English portfolio of Gregory Custodio</title>
+  <desc id="desc">An open book, alphabet tiles, and a conversation bubble on a blue background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10244a"/>
+      <stop offset="1" stop-color="#07122b"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6fbff"/>
+      <stop offset="1" stop-color="#c5eaff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#5cd0ff" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#background)"/>
+  <rect width="640" height="360" rx="18" fill="url(#grid)"/>
+  <circle cx="542" cy="67" r="95" fill="#2f6bff" opacity=".16"/>
+  <path d="M0 282c106-48 205-46 302 4s211 56 338 4v70H0z" fill="#0b1a3b" opacity=".86"/>
+  <g transform="translate(52 92)">
+    <path d="M0 23c40-14 80-8 119 16v137c-39-24-79-30-119-16z" fill="url(#page)" stroke="#5cd0ff" stroke-width="3"/>
+    <path d="M119 39c39-24 79-30 119-16v137c-40-14-80-8-119 16z" fill="#e1f4ff" stroke="#5cd0ff" stroke-width="3"/>
+    <path d="M119 39v137" stroke="#2f6bff" stroke-width="3"/>
+    <path d="M22 55c25-5 48-1 72 9M22 78c25-5 48-1 72 9M22 101c25-5 48-1 72 9M143 64c24-10 48-14 72-9M143 87c24-10 48-14 72-9M143 110c24-10 48-14 72-9" fill="none" stroke="#2f6bff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+    <path d="M13 22c34-9 68-3 106 18M225 22c-34-9-68-3-106 18" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="5"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="71" y="286" width="48" height="44" rx="8" fill="#2f6bff"/>
+    <rect x="129" y="286" width="48" height="44" rx="8" fill="#146f9e"/>
+    <rect x="187" y="286" width="48" height="44" rx="8" fill="#20a6b8"/>
+    <text x="95" y="316" fill="#fff" font-size="24">A</text>
+    <text x="153" y="316" fill="#fff" font-size="24">B</text>
+    <text x="211" y="316" fill="#fff" font-size="24">C</text>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <path d="M331 82h241a17 17 0 0 1 17 17v110a17 17 0 0 1-17 17H443l-34 28v-28h-78a17 17 0 0 1-17-17V99a17 17 0 0 1 17-17z" fill="#0b1a3b" stroke="#5cd0ff" stroke-opacity=".7" stroke-width="2"/>
+    <text x="354" y="136" fill="#5cd0ff" font-size="17" font-weight="700" letter-spacing="3">LANGUAGE PORTFOLIO</text>
+    <text x="350" y="178" fill="#e8f0ff" font-size="38" font-weight="700" letter-spacing="1">ENGLISH</text>
+    <text x="353" y="204" fill="#9bb0d6" font-size="15" letter-spacing="2">GREGORY CUSTODIO</text>
+    <path d="M354 252h82M454 252h52M524 252h35" stroke="#5cd0ff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
