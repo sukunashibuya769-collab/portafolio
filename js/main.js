@@ -119,7 +119,7 @@ fetch("img/manifest.json")
             </span>
           </button>
           <a href="${section.pdf}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex min-h-11 items-center gap-2 border-t border-ink/20 px-1 pt-3 text-xs font-black uppercase tracking-wide text-blue hover:text-red">
-            Abrir PDF del trabajo <span aria-hidden="true">↗</span>
+            ${section.pdf.endsWith(".html") ? "Abrir portafolio completo" : "Abrir PDF del trabajo"} <span aria-hidden="true">↗</span>
           </a>
         `;
         card.querySelector(".evidence-preview").addEventListener("click", () => openEvidenceImage(source, alt));

@@ -270,5 +270,31 @@
       "img/port142.jpg"
     ],
     "pdf": "docs/taller-excel-tecnopana.pdf"
+  },
+  {
+    "id": "redaccion-informes",
+    "number": "11",
+    "title": "Portafolio digital de Redacción de Informes",
+    "description": "Portafolio CRA-14 elaborado por Daniel Dominguez, Narciso Castillo, Nadier Garcia, Anthony Celeno y Geraldine Garcia.",
+    "guide": [],
+    "work": [
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-01.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-02.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-03.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-04.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-05.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-06.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-07.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-08.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-09.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-10.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-11.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-12.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-13.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-14.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-15.jpg",
+      "docs/portafolio-redaccion-informes-cra14-slides/slide-16.jpg"
+    ],
+    "pdf": "redaccion-informes-cra14.html"
   }
 ]
