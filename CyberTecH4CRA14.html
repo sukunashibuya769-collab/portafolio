@@ -752,6 +752,15 @@ function saveTracked(k,v){const next=JSON.stringify(v);let previous;
 /* Contenido editable y guardado */
 const persist=()=>$$('[data-persist]');
 const defaults={};persist().forEach(p=>defaults[p.dataset.pid]=p.innerHTML);
+const portfolioTemplate=document.createElement('div');portfolioTemplate.innerHTML=defaults.portafolio;
+const defaultEnglish=$('[data-panel="p2"]',portfolioTemplate),defaultKendalCard=defaultEnglish&&$$('.card',defaultEnglish).find(card=>{const title=$('h3',card);return title&&/^kendall? abrego$/i.test(title.textContent.trim())});
+if(defaultKendalCard){
+  const title=$('h3',defaultKendalCard),image=$('.media img',defaultKendalCard),link=$('a.ext',defaultKendalCard);
+  if(title)title.textContent='Kendal Abrego';
+  if(image){image.src='img/english-kendal.jpg';image.alt='Portafolio de inglés de Kendal Abrego'}
+  if(link){link.href='docs/portafolio-kendal.pptx';link.target='_blank';link.rel='noopener noreferrer'}
+  defaults.portafolio=portfolioTemplate.innerHTML
+}
 const imageExtraSections={
   introduccion:['Aplicaciones web en la vida diaria','Usos y servicios en línea'],
   fundamentos:['Arquitectura cliente-servidor','Comunicación entre cliente y servidor'],
@@ -771,6 +780,8 @@ function applyContent(map){
       if(latestCard&&list){if(previousCard)previousCard.replaceWith(latestCard.cloneNode(true));else list.prepend(latestCard.cloneNode(true));changed=true}
       const defaultDavid=$('a[href="docs/digital-portfolio-david.pdf"]',defaultContent),davidCard=english&&$$('.card',english).find(card=>{const title=$('h3',card);return title&&title.textContent.trim()==='David Pinilla'}),davidAction=davidCard&&$('a.ext',davidCard);
       if(defaultDavid&&davidAction&&!davidAction.getAttribute('href')){davidAction.setAttribute('href',defaultDavid.getAttribute('href'));davidAction.setAttribute('target','_blank');davidAction.setAttribute('rel','noopener noreferrer');changed=true}
+      const defaultKendal=$('a[href="docs/portafolio-kendal.pptx"]',defaultContent),latestKendalCard=defaultKendal&&defaultKendal.closest('.card'),previousKendalCard=english&&$$('.card',english).find(card=>{const title=$('h3',card);return title&&/^kendall? abrego$/i.test(title.textContent.trim())});
+      if(latestKendalCard&&list){if(previousKendalCard)previousKendalCard.replaceWith(latestKendalCard.cloneNode(true));else list.append(latestKendalCard.cloneNode(true));changed=true}
     }
     $$('[data-video-slots-v1]',content).forEach(marker=>{marker.remove();changed=true});
     $$('.video-extra',content).forEach(extra=>{extra.remove();changed=true});
